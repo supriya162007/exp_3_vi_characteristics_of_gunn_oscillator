@@ -117,24 +117,8 @@ OFF State (Wave Base) | 1.10 mm | 18.6 dB | 0.31 V
 Negative Differential Resistance (Rn)
 The dynamic negative resistance is computed across the active region from the threshold point (Vth, Ipeak) to the valley operating point (Vop, Ivalley):
 
-Delta V = Vop - Vth = 8.0 V - 3.4 V = 4.6 V
-Delta I = Ivalley - Ipeak = 150 mA - 295 mA = -145 mA = -0.145 A
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/cfb57b4a-b96c-41cd-aaf4-323249e305a6" />
 
-Rn = Delta V / Delta I = 4.6 V / (-0.145 A) = -31.72 Ohms
-
-Peak-to-Valley Current Ratio (PVCR)
-PVCR = Ipeak / Ivalley = 295 mA / 150 mA = 1.97
-
-Depth of Modulation of PIN Diode
-
-Method A: Decibel Method (from VSWR / Power Meter)
-Depth of Modulation (dB) = Reading_ON - Reading_OFF
-Depth of Modulation = 34.2 dB - 18.6 dB = 15.6 dB
-
-Method B: Percentage Modulation Method (from CRO trace)
-m = [(Vmax - Vmin) / (Vmax + Vmin)] * 100%
-m = [(1.85 - 0.31) / (1.85 + 0.31)] * 100%
-m = (1.54 / 2.16) * 100% = 71.30%
 ## Precautions
 
 * Check the connections before switching on the kit.
