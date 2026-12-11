@@ -117,7 +117,8 @@ OFF State (Wave Base) | 1.10 mm | 18.6 dB | 0.31 V
 Negative Differential Resistance (Rn)
 The dynamic negative resistance is computed across the active region from the threshold point (Vth, Ipeak) to the valley operating point (Vop, Ivalley):
 
-<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/88aceca5-db92-4c3a-ac07-ac5d0778947a" />
+<img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/3af21a25-ed9e-4a96-806c-76808e30f82d" />
+
 
 
 ## Precautions
